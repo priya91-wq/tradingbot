@@ -1,0 +1,21 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+market_data_check/data/
+experiments/output/
+data/history/
+
+# --- added before first push ---
+.env
+.env.*
+!.env.example
+**/.env
+*.key
+*.pem
+.DS_Store
+**/.DS_Store
+_doc_backups_*/
+Claude outputs/
+.venv/
+venv/
